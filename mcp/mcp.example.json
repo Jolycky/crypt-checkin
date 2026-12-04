@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "crypt-checkin": {
+      "command": "node",
+      "args": ["mcp/server.mjs"],
+      "env": { "ATTENDANCE_CSV": "attendance.csv" },
+      "disabled": false,
+      "autoApprove": ["who_is_still_buried", "attendance_summary"]
+    }
+  }
+}

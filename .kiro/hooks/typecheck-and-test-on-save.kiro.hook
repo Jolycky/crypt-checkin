@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Typecheck and test on save",
+  "description": "When a source file is saved, run the typecheck and unit tests so a broken ritual is caught early.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/**/*.ts", "src/**/*.tsx", "mcp/**/*.mjs"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Run `npm run typecheck` and `npm test`. If anything fails, fix the cause and explain it in one sentence. Keep ghost error messages clear: they must say what to do next."
+  }
+}
