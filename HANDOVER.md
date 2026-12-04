@@ -3,7 +3,6 @@
 ## Links
 - GitHub (public, MIT): https://github.com/Jolycky/crypt-checkin
 - Live (Vercel production): https://crypt-checkin.vercel.app
-- Local folder: `/Users/josebagus/.kiro/crew/workspace/crypt-checkin`
 
 ## What it is
 Offline event check-in desk. Each guest who checks in "rises from a coffin". Guest list and state live in the browser (`localStorage`). No backend, no keys. Kiroween 2026, Costume Contest.
@@ -37,13 +36,13 @@ Note: the demo data persists in the browser. To restart, clear site data for the
 - Tests: `src/lib.test.ts` (7 Vitest tests, CSV parsing and check-in state)
 
 ## Screenshots (1280x800 viewport, retina 2560x1600 PNG)
-- `/Users/josebagus/.kiro/crew/workspace/crypt-checkin/docs/screenshots/00-empty-crypt.png`
-- `/Users/josebagus/.kiro/crew/workspace/crypt-checkin/docs/screenshots/01-desk.png`
-- `/Users/josebagus/.kiro/crew/workspace/crypt-checkin/docs/screenshots/02-rising-from-coffin.png`
+- `docs/screenshots/00-empty-crypt.png`
+- `docs/screenshots/01-desk.png`
+- `docs/screenshots/02-rising-from-coffin.png`
 
 ## Run locally
 ```bash
-cd /Users/josebagus/.kiro/crew/workspace/crypt-checkin
+cd crypt-checkin
 npm install
 npm run dev      # http://localhost:5173
 npm test         # 7 tests
