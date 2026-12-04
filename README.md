@@ -6,7 +6,9 @@ Built for Kiroween 2026 (Costume Contest). Spooky on the outside, fast at the do
 
 ![Crypt Check-in](docs/screenshots/01-desk.png)
 
-**Live:** LIVE_URL_PLACEHOLDER
+![A guest rising from the coffin](docs/screenshots/02-rising-from-coffin.png)
+
+**Live:** https://crypt-checkin.vercel.app
 
 ## Who it is for
 
