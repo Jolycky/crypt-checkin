@@ -51,6 +51,7 @@ npm run build
 ```
 
 ## Not done / caveats
+- **Merge PR #1 first:** https://github.com/Jolycky/crypt-checkin/pull/1 . It adds the screenshots, the README live link and this file. The sandbox blocks pushes to `main`, so `main` has the app, `.kiro` files and tests, but not these docs yet. Jose: open the PR and click Merge, or run `gh pr merge 1 --merge -R Jolycky/crypt-checkin`.
 - `.kiro/settings/mcp.json` is NOT in the repo. The Kiro Crew sandbox blocks writing that path. Same content is in `mcp/mcp.example.json`. Fix before submit if the judges should see it at that path: `mkdir -p .kiro/settings && cp mcp/mcp.example.json .kiro/settings/mcp.json && git add .kiro/settings/mcp.json && git commit -m "Add Kiro MCP settings" && git push`.
 - Vercel is not linked to GitHub (the Vercel account has no GitHub app connected). The live site was deployed inline from the same source, so pushes to GitHub do not auto-deploy.
 - The live deploy skips the test file and `tsconfig.json` (build runs `vite build` only). The repo build runs `tsc` first and passes locally.
